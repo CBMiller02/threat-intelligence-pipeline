@@ -1,0 +1,7 @@
+2026-12-15T18:03:00+00:00 lab-vm sshd[1234]: Failed password for alice from 192.0.2.10 port 51422 ssh2
+2026-12-15T18:03:30+00:00 lab-vm sshd[1235]: Accepted password for bob from 198.51.100.25 port 51423 ssh2
+
+2026-12-15T18:03:30+00:00 lab-vm sshd[1236]: Failed password for alice from 192.0.2.10 port 51424 ssh2
+2026-12-15T18:04:00+00:00 lab-vm sshd[1237]: Failed password for alice from 192.0.2.10 port 51425 ssh2
+2026-12-15T18:04:30+00:00 lab-vm sshd[1238]: Failed password for alice from 192.0.2.10 port 51426 ssh2
+2026-12-15T18:05:00+00:00 lab-vm sshd[1239]: Failed password for alice from 192.0.2.10 port 51427 ssh2
